@@ -12,11 +12,11 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 8cb935c63a86ca3e5fb38758edd5bb8ec44dccdd
+      ref: e4fe0a4debf3ee25cc20d27bf518846457e58da4
   bilgi_motoru:
     git:
       url: https://github.com/taktemurr-ops/bilgi-motoru
-      ref: 212086f11e42553f4c86e8913340a090b935c852
+      ref: 39ab5c04cc1f609bff4ed0a94b688ea93159d1cd
 
 dev_dependencies:
   flutter_test:
